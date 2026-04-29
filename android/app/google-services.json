@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "954321231375",
+    "project_id": "estancia-daan-banwa",
+    "storage_bucket": "estancia-daan-banwa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:954321231375:android:16c9b95bb8dc7a694b0d7a",
+        "android_client_info": {
+          "package_name": "com.daanbanwa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBG8OmB2WE7osq3w-0xOaRcPHBvkW26720"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
